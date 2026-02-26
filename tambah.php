@@ -42,9 +42,8 @@ require 'style.php';
 
   <header>
     <div class="logo-block">
-      <div class="logo-eyebrow">// Tambah Koleksi</div>
-      <div class="logo-title">PUSTAKA</div>
-      <div class="logo-sub">Manajemen Koleksi Buku Digital</div>
+      <div class="logo-eyebrow">Tambah Koleksi</div>
+      <div class="logo-title">BOOKNEST</div>
     </div>
   </header>
 

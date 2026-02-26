@@ -50,7 +50,7 @@ require 'style.php';
 
   <header>
     <div class="logo-block">
-      <div class="logo-title">PUSTAKA</div>
+      <div class="logo-title">BOOKNEST</div>
   </header>
 
   <div class="form-page">
